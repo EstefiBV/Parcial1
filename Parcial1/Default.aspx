@@ -127,8 +127,8 @@ CORRECCIÓN #2:
                     <h2 class="u2-card-title">Request / Response y QueryString</h2>
 
                     <p>
-                        <strong>Request</strong> trae información desde el navegador al servidor.
-                        <strong>Response</strong> envía la respuesta del servidor al navegador.
+                        <strong>Request</strong>a la información que el navegador envía al servidor, como datos de formularios o parámetros en la URL.  
+                        <strong>Response</strong> envía la respuesta del servidor al navegador.     
                     </p>
 
                     <p>
