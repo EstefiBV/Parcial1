@@ -1,0 +1,173 @@
+﻿/* ============================
+   UNIDAD 2 - SITIO WEB ESTABLE
+   Idea: dar una apariencia limpia, seria y organizada
+============================ */
+
+/* Estilo base para el contenedor principal <main> */
+.u2-main {
+    padding: 20px 10px; /* Espacio interno alrededor de todo el contenido */
+}
+
+/* Sección principal / Hero (portada de la unidad) */
+.u2-hero {
+    background: #e0e3e8; /* Color de fondo gris muy claro */
+    border-radius: 8px; /* Esquinas ligeramente redondeadas */
+    padding: 20px; /* Espacio interno */
+    margin-bottom: 25px; /* Separación hacia la sección de abajo */
+    border: 1px solid #e0e3e8; /* Borde suave para dar sensación de bloque */
+}
+
+/* Título principal de la unidad (h1) */
+.u2-title {
+    font-size: 1.6rem; /* Tamaño de letra grande */
+    font-weight: 700; /* Negrita fuerte */
+    margin-bottom: 10px; /* Separación hacia el párrafo siguiente */
+}
+
+/* Párrafo introductorio (texto guía debajo del título) */
+.u2-lead {
+    font-size: 2rem; /* Tamaño de texto estándar */
+    margin-bottom: 8px; /* Separación inferior para respirar */
+}
+
+/* Párrafo resaltado (idea central) */
+.u2-highlight {
+    font-size: 0.95rem; /* Levemente más pequeño */
+    font-weight: 600; /* Negrita media */
+    color: #000000; /* Azul sobrio para resaltar sin perder seriedad */
+}
+
+/* Contenedor de la imagen del hero (columna derecha) */
+.u2-hero-image-container {
+    display: flex; /* Usamos flexbox para centrar la imagen */
+    align-items: center; /* Centra verticalmente la imagen */
+    justify-content: center; /* Centra horizontalmente la imagen */
+}
+
+/* Separación entre secciones de contenido (tarjetas) */
+.u2-section {
+    margin-bottom: 25px; /* Deja espacio entre sección y sección */
+}
+
+/* Tarjeta de contenido (cada recuadro blanco) */
+.u2-card {
+    background: #ffffff; /* Fondo blanco para resaltar sobre el gris */
+    border-radius: 8px; /* Esquinas redondeadas */
+    padding: 12px 12px; /* Espacio interno */
+    border: 1px solid #e0e3e8; /* Borde suave alrededor */
+    box-shadow: 0 2px 6px rgba(0,0,0,0.04);
+    width: 931px;
+    margin-right: 0px;
+}
+
+/* Título dentro de cada tarjeta (h2) */
+.u2-card-title {
+    font-size: 1.2rem; /* Más grande que texto normal */
+    font-weight: 600; /* Negrita media */
+    margin-bottom: 8px; /* Espacio hacia el contenido de la tarjeta */
+}
+
+/* Estilo básico para labels (texto asociado a controles) */
+.u2-label,
+.u2-label-info {
+    display: inline-block; /* Se comporta como texto pero admite márgenes */
+    margin-top: 7px; /* Un poco de espacio arriba */
+    margin-bottom: 4px; /* Un poco de espacio abajo */
+}
+
+/* Label de información o resultados (mensajes en azul) */
+.u2-label-info {
+    color: #852; /* Azul oscuro, resalta sobre el texto normal */
+    font-weight: 500; /* Negrita ligera para destacar */
+}
+
+/* Tamaño y ancho de campos y listas (TextBox, DropDown, ListBox, CheckBoxList, RadioButtonList) */
+.u2-input,
+.u2-select,
+.u2-list,
+.u2-checkbox-list,
+.u2-radio-list {
+    width: 100%; /* Ocupa todo el ancho del contenedor */
+    max-width: 320px; /* No se hace más ancho de 320px para que sea manejable */
+    margin-bottom: 9px; /* Espacio con el siguiente elemento */
+}
+
+/* Estilo visual de inputs y listas (bordes, padding, etc.) */
+.u2-input,
+.u2-select,
+.u2-list {
+    padding: 6px 8px; /* Espacio interno para que el texto no pegue con el borde */
+    border-radius: 4px; /* Esquinas suaves */
+    border: 1px solid #555f6b; /* Borde gris claro */
+    font-size: 0.95rem; /* Tamaño ligeramente menor al estándar */
+}
+
+/* Estilo general para los botones */
+.u2-btn {
+    display: inline-block; /* Permite margen y padding como un bloque pequeño */
+    padding: 6px 14px; /* Tamaño interno del botón (alto y ancho) */
+    margin-top: 6px; /* Separación con el elemento de arriba */
+    border-radius: 4px; /* Esquinas redondeadas */
+    border: 1px solid #2f5b8f; /* Borde azul acorde al tema */
+    background: #3d6faa; /* Color de fondo azul principal */
+    color: #000000; /* Texto blanco para buen contraste */
+    font-size: 0.9rem; /* Tamaño de texto del botón */
+    cursor: pointer; /* Manito al pasar por encima */
+    text-decoration: none; /* Quita subrayado si se usa en enlaces */
+}
+
+    /* Estado hover del botón principal (cuando el mouse pasa encima) */
+    .u2-btn:hover {
+        background: #2f5b8f; /* Azul un poco más oscuro para efecto visual */
+    }
+
+/* Botón secundario (normalmente fondo blanco y borde azul) */
+.u2-btn-secondary {
+    background: #2f5b8f; /* Fondo blanco */
+    color: #2f5b8f; /* Texto azul */
+}
+
+    /* Hover del botón secundario */
+    .u2-btn-secondary:hover {
+        background: #e2e8f0; /* Gris claro al pasar el mouse */
+    }
+
+/* Ajuste para botones en línea (para que no se peguen demasiado) */
+.u2-btn-inline {
+    margin-left: 4px; /* Pequeño espacio a la izquierda cuando van seguidos */
+}
+
+/* Estilo base para CheckBox y RadioButton (separación entre ellos y el texto) */
+.u2-checkbox,
+.u2-radio {
+    margin-right: 6px; /* Espacio a la derecha del control */
+    margin-bottom: 4px; /* Espacio hacia abajo para que no se amontonen */
+}
+
+/* GridView: separaciones alrededor de la tabla */
+.u2-grid {
+    margin-top: 10px; /* Espacio por encima de la tabla */
+    margin-bottom: 10px; /* Espacio por debajo de la tabla */
+}
+
+/* Imágenes generales dentro de esta unidad */
+.u2-image {
+    max-width: 100%; /* La imagen no supera el ancho del contenedor */
+    height: auto; /* Altura proporcional al ancho (respeta proporciones) */
+    border-radius: 6px; /* Esquinas redondeadas */
+    margin-top: 10px; /* Espacio superior respecto al contenido anterior */
+}
+
+/* Versión pequeña de la imagen (por ejemplo junto al GridView) */
+.u2-image-small {
+    max-width: 220px;
+    width: 905px;
+}
+
+/* Notas pequeñas de texto explicativo (ej: ejemplo de URL) */
+.u2-note {
+    font-size: 0.85rem; /* Texto más pequeño que el normal */
+    color: #d41212; /* Gris oscuro, menos llamativo que el texto principal */
+    margin-top: 6px; /* Separación hacia el elemento superior */
+}
+

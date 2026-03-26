@@ -1,0 +1,167 @@
+﻿.u2-main {
+    padding: 20px 10px;
+}
+
+.u2-hero {
+    background: #f4f6f8;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 25px;
+    border: 1px solid #d0d4da;
+}
+
+.u2-title {
+    font-size: 1.8rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.u2-lead {
+    font-size: 1rem;
+    margin-bottom: 8px;
+}
+
+.u2-highligtht {
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: #2f5b8f;
+}
+
+.u2-hero-image-container {
+    display: flex;
+    justify-content: center;
+    /centrar horizontalmente/ align-items: center; /*centrar verticalmetne */
+}
+
+.u2-image {
+    max-width: 100%;
+    height: auto;
+    border-radius: 6px;
+    margin-top: 10px;
+}
+
+.u2-section {
+    margin-bottom: 25px
+}
+
+.u2-card {
+    background: fffff;
+    border-radius: 8px;
+    padding: 16px 18px;
+    border: 1px solid #e0e3e8;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.04);
+}
+
+.u2-card-tittle {
+    font-size: 1.2rem;
+    font-weight: 600;
+    margin-bottom: 10px
+}
+
+.u2-label, .u2-label-info {
+    display: inline-block;
+    margin-top: 4px;
+    margin-bottom: 4px;
+}
+
+.u2-label-info {
+    color: #1f4b7a;
+    font-weight: 500;
+}
+
+.u2-btn {
+    display: inline-block;
+    padding: 6px 14px;
+    margin-top: 6px;
+    border-radius: 4px;
+    border: 1px solid #2f5b8f;
+    background: #3d6faa;
+    color: deepskyblue;
+    font-size: 0.95rem;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+    .u2-btn:hover {
+        background: #355f92;
+    }
+
+.u2-btn-secondary {
+    background: #ffffff;
+    color: #2f5b8f;
+}
+
+    .u2-btn-secondary:hover {
+        background: #e2e8f0;
+    }
+/* Nota explicativa con texto pequeño */
+.u2-note {
+    font-size: 0.85rem;
+    color: #555f6b;
+    margin-top: 6px;
+    .u2-input
+
+{
+    width: 100%;
+    max-width: 320px;
+    margin-bottom: 8px;
+    padding: 6px 8px;
+    border-radius: 4px;
+    border: 1px solid #c9ced6;
+    font-size: 0.95rem;
+}
+
+.u2-list {
+    width: 100%;
+    max-width: 320px;
+    margin-bottom: 8px;
+    padding: 6px 8px;
+    border-radius: 4px;
+    border: 1px solid #c9ced6;
+    font-size: 0.95rem;
+}
+
+.u2-select {
+    width: 100%;
+    max-width: 320px;
+    margin-bottom: 8px;
+    padding: 6px 8px;
+    border-radius: 4px;
+    border: 1px solid #c9ced6;
+    font-size: 0.95rem;
+}
+/* Botón en línea (para que no quede pegado) */
+.u2-btn-inline {
+    margin-left: 4px;
+}
+/* RadioButton individual (Sí/No) */
+.u2-radio {
+    margin-right: 6px;
+    margin-bottom: 4px;
+}
+/* RadioButtonList con el mismo ancho base */
+.u2-radio-list {
+    width: 100%;
+    max-width: 320px;
+    margin-bottom: 8px;
+}
+
+.u2-checkbox {
+    margin-right: 6px;
+    margin-bottom: 4px;
+}
+
+.u2-checkbox-list {
+    width: 100%;
+    max-width: 320px;
+    margin-bottom: 8px;
+}
+
+.u2-grid {
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+/* Imagen pequeña al lado de la tabla */
+.u2-image-small {
+    max-width: 220px;
+}
